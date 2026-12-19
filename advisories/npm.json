@@ -1,15 +1,64 @@
 {
   "ecosystem": "npm",
   "window": "30d",
-  "total_cves": 0,
-  "critical_count": 0,
+  "total_cves": 2,
+  "critical_count": 2,
   "high_count": 0,
   "medium_count": 0,
   "low_count": 0,
-  "kev_count": 0,
-  "with_fix_count": 0,
-  "last_updated": "2026-06-23T16:32:26.807725+00:00",
-  "expires_at": "2026-06-23T20:32:26.807725+00:00",
-  "cves": [],
-  "top_packages": []
+  "kev_count": 1,
+  "with_fix_count": 2,
+  "last_updated": "2026-12-19T16:31:13.347578+00:00",
+  "expires_at": "2026-12-19T20:31:13.347578+00:00",
+  "cves": [
+    {
+      "cve_id": "CVE-2025-29927",
+      "summary": "CVE CVE-2025-29927 affects next. Review recommended.",
+      "severity": "critical",
+      "cvss_score": 9.1,
+      "epss_percentile": 0.99937,
+      "kev_listed": true,
+      "has_fix": true,
+      "fix_version": "16.5.2",
+      "packages": [
+        "next.js",
+        "next"
+      ],
+      "published_date": null,
+      "kev_date_added": "2026-12-16T00:00:00",
+      "added_to_advisory": "2026-12-16T20:31:23.711294+00:00",
+      "priority_score": 98.6311
+    },
+    {
+      "cve_id": "CVE-2024-3094",
+      "summary": "CVE CVE-2024-3094 affects xz. Review recommended.",
+      "severity": "critical",
+      "cvss_score": 10.0,
+      "epss_percentile": 0.99809,
+      "kev_listed": false,
+      "has_fix": true,
+      "fix_version": "2.0.2",
+      "packages": [
+        "xz"
+      ],
+      "published_date": null,
+      "kev_date_added": null,
+      "added_to_advisory": "2026-11-24T00:31:07.055422+00:00",
+      "priority_score": 49.9427
+    }
+  ],
+  "top_packages": [
+    {
+      "package": "next.js",
+      "count": 1
+    },
+    {
+      "package": "next",
+      "count": 1
+    },
+    {
+      "package": "xz",
+      "count": 1
+    }
+  ]
 }
