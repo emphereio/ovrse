@@ -1,15 +1,128 @@
 {
   "ecosystem": "maven",
   "window": "30d",
-  "total_cves": 0,
+  "total_cves": 4,
   "critical_count": 0,
   "high_count": 0,
-  "medium_count": 0,
+  "medium_count": 4,
   "low_count": 0,
-  "kev_count": 0,
-  "with_fix_count": 0,
-  "last_updated": "2026-06-23T16:32:28.154715+00:00",
-  "expires_at": "2026-06-23T20:32:28.154715+00:00",
-  "cves": [],
-  "top_packages": []
+  "kev_count": 4,
+  "with_fix_count": 4,
+  "last_updated": "2026-12-19T16:31:14.332450+00:00",
+  "expires_at": "2026-12-19T20:31:14.332450+00:00",
+  "cves": [
+    {
+      "cve_id": "CVE-2025-4388",
+      "summary": "CVE CVE-2025-4388 affects com.liferay:com.liferay.marketplace.app.manager.web. Review recommended.",
+      "severity": "medium",
+      "cvss_score": 6.0,
+      "epss_percentile": 0.90727,
+      "kev_listed": true,
+      "has_fix": true,
+      "fix_version": "5.0.52",
+      "packages": [
+        "com.liferay:com.liferay.marketplace.app.manager.web",
+        "liferay-portal"
+      ],
+      "published_date": null,
+      "kev_date_added": "2026-12-16T00:00:00",
+      "added_to_advisory": "2026-12-16T20:31:24.475895+00:00",
+      "priority_score": 91.21809999999999
+    },
+    {
+      "cve_id": "CVE-2023-45648",
+      "summary": "CVE CVE-2023-45648 affects org.apache.tomcat:tomcat. Review recommended.",
+      "severity": "medium",
+      "cvss_score": 5.3,
+      "epss_percentile": 0.9352,
+      "kev_listed": true,
+      "has_fix": true,
+      "fix_version": "11.0.30",
+      "packages": [
+        "org.apache.tomcat:tomcat-coyote",
+        "tomcat",
+        "org.apache.tomcat:tomcat",
+        "org.apache.tomcat.embed:tomcat-embed-core"
+      ],
+      "published_date": null,
+      "kev_date_added": "2026-12-16T00:00:00",
+      "added_to_advisory": "2026-12-16T20:31:24.475830+00:00",
+      "priority_score": 91.006
+    },
+    {
+      "cve_id": "CVE-2024-25608",
+      "summary": "CVE CVE-2024-25608 affects com.liferay.portal:release.portal.bom. Review recommended.",
+      "severity": "medium",
+      "cvss_score": 6.0,
+      "epss_percentile": 0.63444,
+      "kev_listed": true,
+      "has_fix": true,
+      "fix_version": "7.4.3.132",
+      "packages": [
+        "com.liferay.portal:release.dxp.bom",
+        "com.liferay.portal:release.portal.bom",
+        "liferay-portal"
+      ],
+      "published_date": null,
+      "kev_date_added": "2026-12-16T00:00:00",
+      "added_to_advisory": "2026-12-16T20:31:24.475873+00:00",
+      "priority_score": 83.0332
+    },
+    {
+      "cve_id": "CVE-2025-4576",
+      "summary": "CVE CVE-2025-4576 affects com.liferay:com.liferay.blogs.web. Review recommended.",
+      "severity": "medium",
+      "cvss_score": 6.0,
+      "epss_percentile": 0.52662,
+      "kev_listed": true,
+      "has_fix": true,
+      "fix_version": "6.0.144",
+      "packages": [
+        "com.liferay:com.liferay.blogs.web",
+        "liferay-portal"
+      ],
+      "published_date": null,
+      "kev_date_added": "2026-12-16T00:00:00",
+      "added_to_advisory": "2026-12-16T20:31:24.475909+00:00",
+      "priority_score": 79.7986
+    }
+  ],
+  "top_packages": [
+    {
+      "package": "liferay-portal",
+      "count": 3
+    },
+    {
+      "package": "com.liferay:com.liferay.marketplace.app.manager.web",
+      "count": 1
+    },
+    {
+      "package": "org.apache.tomcat:tomcat-coyote",
+      "count": 1
+    },
+    {
+      "package": "tomcat",
+      "count": 1
+    },
+    {
+      "package": "org.apache.tomcat:tomcat",
+      "count": 1
+    },
+    {
+      "package": "org.apache.tomcat.embed:tomcat-embed-core",
+      "count": 1
+    },
+    {
+      "package": "com.liferay.portal:release.dxp.bom",
+      "count": 1
+    },
+    {
+      "package": "com.liferay.portal:release.portal.bom",
+      "count": 1
+    },
+    {
+      "package": "com.liferay:com.liferay.blogs.web",
+      "count": 1
+    }
+  ]
 }

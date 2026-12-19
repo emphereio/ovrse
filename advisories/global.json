@@ -1,35 +1,17 @@
 {
   "window": "30d",
-  "total_cves": 0,
+  "total_cves": 8,
   "total_ecosystems": 6,
-  "last_updated": "2026-06-23T16:32:29.324267+00:00",
+  "last_updated": "2026-12-19T16:31:15.088072+00:00",
   "ecosystems": {
     "maven": {
       "ecosystem": "maven",
-      "total_cves": 0,
+      "total_cves": 4,
       "critical_count": 0,
       "high_count": 0,
-      "kev_count": 0,
-      "with_fix_count": 0,
-      "last_updated": "2026-06-23T16:32:28.154715+00:00"
-    },
-    "pypi": {
-      "ecosystem": "pypi",
-      "total_cves": 0,
-      "critical_count": 0,
-      "high_count": 0,
-      "kev_count": 0,
-      "with_fix_count": 0,
-      "last_updated": "2026-06-23T16:32:27.476921+00:00"
-    },
-    "go": {
-      "ecosystem": "go",
-      "total_cves": 0,
-      "critical_count": 0,
-      "high_count": 0,
-      "kev_count": 0,
-      "with_fix_count": 0,
-      "last_updated": "2026-06-23T16:32:27.700963+00:00"
+      "kev_count": 4,
+      "with_fix_count": 4,
+      "last_updated": "2026-12-19T16:31:14.332450+00:00"
     },
     "cargo": {
       "ecosystem": "cargo",
@@ -38,7 +20,16 @@
       "high_count": 0,
       "kev_count": 0,
       "with_fix_count": 0,
-      "last_updated": "2026-06-23T16:32:28.333151+00:00"
+      "last_updated": "2026-12-19T16:31:14.731957+00:00"
+    },
+    "pypi": {
+      "ecosystem": "pypi",
+      "total_cves": 0,
+      "critical_count": 0,
+      "high_count": 0,
+      "kev_count": 0,
+      "with_fix_count": 0,
+      "last_updated": "2026-12-19T16:31:13.817927+00:00"
     },
     "gem": {
       "ecosystem": "gem",
@@ -47,17 +38,173 @@
       "high_count": 0,
       "kev_count": 0,
       "with_fix_count": 0,
-      "last_updated": "2026-06-23T16:32:29.157337+00:00"
+      "last_updated": "2026-12-19T16:31:14.908059+00:00"
     },
     "npm": {
       "ecosystem": "npm",
-      "total_cves": 0,
-      "critical_count": 0,
+      "total_cves": 2,
+      "critical_count": 2,
       "high_count": 0,
-      "kev_count": 0,
-      "with_fix_count": 0,
-      "last_updated": "2026-06-23T16:32:26.807725+00:00"
+      "kev_count": 1,
+      "with_fix_count": 2,
+      "last_updated": "2026-12-19T16:31:13.347578+00:00"
+    },
+    "go": {
+      "ecosystem": "go",
+      "total_cves": 2,
+      "critical_count": 0,
+      "high_count": 1,
+      "kev_count": 2,
+      "with_fix_count": 2,
+      "last_updated": "2026-12-19T16:31:14.093366+00:00"
     }
   },
-  "top_critical": []
+  "top_critical": [
+    {
+      "cve_id": "CVE-2025-29927",
+      "summary": "CVE CVE-2025-29927 affects next. Review recommended.",
+      "severity": "critical",
+      "cvss_score": 9.1,
+      "epss_percentile": 0.99937,
+      "kev_listed": true,
+      "has_fix": true,
+      "fix_version": "16.5.2",
+      "packages": [
+        "next.js",
+        "next"
+      ],
+      "published_date": null,
+      "kev_date_added": "2026-12-16T00:00:00",
+      "added_to_advisory": "2026-12-16T20:31:23.711294+00:00",
+      "priority_score": 98.6311
+    },
+    {
+      "cve_id": "CVE-2025-4123",
+      "summary": "CVE CVE-2025-4123 affects github.com/grafana/grafana. Review recommended.",
+      "severity": "high",
+      "cvss_score": 7.5,
+      "epss_percentile": 0.99898,
+      "kev_listed": true,
+      "has_fix": true,
+      "fix_version": "v6.1.6+incompatible",
+      "packages": [
+        "github.com/grafana/grafana",
+        "grafana"
+      ],
+      "published_date": null,
+      "kev_date_added": "2026-12-16T00:00:00",
+      "added_to_advisory": "2026-12-16T20:31:24.288051+00:00",
+      "priority_score": 96.21940000000001
+    },
+    {
+      "cve_id": "CVE-2025-4388",
+      "summary": "CVE CVE-2025-4388 affects com.liferay:com.liferay.marketplace.app.manager.web. Review recommended.",
+      "severity": "medium",
+      "cvss_score": 6.0,
+      "epss_percentile": 0.90727,
+      "kev_listed": true,
+      "has_fix": true,
+      "fix_version": "5.0.52",
+      "packages": [
+        "com.liferay:com.liferay.marketplace.app.manager.web",
+        "liferay-portal"
+      ],
+      "published_date": null,
+      "kev_date_added": "2026-12-16T00:00:00",
+      "added_to_advisory": "2026-12-16T20:31:24.475895+00:00",
+      "priority_score": 91.21809999999999
+    },
+    {
+      "cve_id": "CVE-2023-45648",
+      "summary": "CVE CVE-2023-45648 affects org.apache.tomcat:tomcat. Review recommended.",
+      "severity": "medium",
+      "cvss_score": 5.3,
+      "epss_percentile": 0.9352,
+      "kev_listed": true,
+      "has_fix": true,
+      "fix_version": "11.0.30",
+      "packages": [
+        "org.apache.tomcat:tomcat-coyote",
+        "tomcat",
+        "org.apache.tomcat:tomcat",
+        "org.apache.tomcat.embed:tomcat-embed-core"
+      ],
+      "published_date": null,
+      "kev_date_added": "2026-12-16T00:00:00",
+      "added_to_advisory": "2026-12-16T20:31:24.475830+00:00",
+      "priority_score": 91.006
+    },
+    {
+      "cve_id": "CVE-2024-37152",
+      "summary": "CVE CVE-2024-37152 affects github.com/argoproj/argo-cd/v2/server. Review recommended.",
+      "severity": "medium",
+      "cvss_score": 5.3,
+      "epss_percentile": 0.84466,
+      "kev_listed": true,
+      "has_fix": true,
+      "fix_version": "2.9.17",
+      "packages": [
+        "argo-cd",
+        "github.com/argoproj/argo-cd/v2/server"
+      ],
+      "published_date": null,
+      "kev_date_added": "2026-12-16T00:00:00",
+      "added_to_advisory": "2026-12-16T20:31:24.288007+00:00",
+      "priority_score": 88.2898
+    },
+    {
+      "cve_id": "CVE-2024-25608",
+      "summary": "CVE CVE-2024-25608 affects com.liferay.portal:release.portal.bom. Review recommended.",
+      "severity": "medium",
+      "cvss_score": 6.0,
+      "epss_percentile": 0.63444,
+      "kev_listed": true,
+      "has_fix": true,
+      "fix_version": "7.4.3.132",
+      "packages": [
+        "com.liferay.portal:release.dxp.bom",
+        "com.liferay.portal:release.portal.bom",
+        "liferay-portal"
+      ],
+      "published_date": null,
+      "kev_date_added": "2026-12-16T00:00:00",
+      "added_to_advisory": "2026-12-16T20:31:24.475873+00:00",
+      "priority_score": 83.0332
+    },
+    {
+      "cve_id": "CVE-2025-4576",
+      "summary": "CVE CVE-2025-4576 affects com.liferay:com.liferay.blogs.web. Review recommended.",
+      "severity": "medium",
+      "cvss_score": 6.0,
+      "epss_percentile": 0.52662,
+      "kev_listed": true,
+      "has_fix": true,
+      "fix_version": "6.0.144",
+      "packages": [
+        "com.liferay:com.liferay.blogs.web",
+        "liferay-portal"
+      ],
+      "published_date": null,
+      "kev_date_added": "2026-12-16T00:00:00",
+      "added_to_advisory": "2026-12-16T20:31:24.475909+00:00",
+      "priority_score": 79.7986
+    },
+    {
+      "cve_id": "CVE-2024-3094",
+      "summary": "CVE CVE-2024-3094 affects xz. Review recommended.",
+      "severity": "critical",
+      "cvss_score": 10.0,
+      "epss_percentile": 0.99809,
+      "kev_listed": false,
+      "has_fix": true,
+      "fix_version": "2.0.2",
+      "packages": [
+        "xz"
+      ],
+      "published_date": null,
+      "kev_date_added": null,
+      "added_to_advisory": "2026-11-24T00:31:07.055422+00:00",
+      "priority_score": 49.9427
+    }
+  ]
 }
