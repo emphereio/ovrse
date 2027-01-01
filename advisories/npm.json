@@ -1,15 +1,74 @@
 {
   "ecosystem": "npm",
   "window": "30d",
-  "total_cves": 0,
-  "critical_count": 0,
+  "total_cves": 2,
+  "critical_count": 2,
   "high_count": 0,
   "medium_count": 0,
   "low_count": 0,
-  "kev_count": 0,
-  "with_fix_count": 0,
-  "last_updated": "2026-06-23T16:32:26.807725+00:00",
-  "expires_at": "2026-06-23T20:32:26.807725+00:00",
-  "cves": [],
-  "top_packages": []
+  "kev_count": 2,
+  "with_fix_count": 2,
+  "last_updated": "2027-01-01T20:31:57.276473+00:00",
+  "expires_at": "2027-01-02T00:31:57.276473+00:00",
+  "cves": [
+    {
+      "cve_id": "CVE-2025-29927",
+      "summary": "CVE CVE-2025-29927 affects next. Review recommended.",
+      "severity": "critical",
+      "cvss_score": 9.1,
+      "epss_percentile": 0.99937,
+      "kev_listed": true,
+      "has_fix": true,
+      "fix_version": "16.5.2",
+      "packages": [
+        "next",
+        "next.js"
+      ],
+      "published_date": null,
+      "kev_date_added": "2026-12-16T00:00:00",
+      "added_to_advisory": "2026-12-16T20:31:23.711294+00:00",
+      "priority_score": 98.6311
+    },
+    {
+      "cve_id": "CVE-2026-161211",
+      "summary": "CVE CVE-2026-161211 affects vnu-jar. Review recommended.",
+      "severity": "critical",
+      "cvss_score": 9.8,
+      "epss_percentile": 0.87987,
+      "kev_listed": true,
+      "has_fix": true,
+      "fix_version": "26.12.22",
+      "packages": [
+        "nu.validator:validator",
+        "vnu-jar",
+        "validator"
+      ],
+      "published_date": null,
+      "kev_date_added": "2026-12-29T00:00:00",
+      "added_to_advisory": "2026-12-29T20:31:24.424717+00:00",
+      "priority_score": 96.0961
+    }
+  ],
+  "top_packages": [
+    {
+      "package": "next",
+      "count": 1
+    },
+    {
+      "package": "next.js",
+      "count": 1
+    },
+    {
+      "package": "nu.validator:validator",
+      "count": 1
+    },
+    {
+      "package": "vnu-jar",
+      "count": 1
+    },
+    {
+      "package": "validator",
+      "count": 1
+    }
+  ]
 }
